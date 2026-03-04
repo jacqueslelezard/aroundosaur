@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub add flutter_map_cancellable_tile_provider)",
+      "Bash(flutter pub add url_launcher)",
+      "WebFetch(domain:paleobiodb.org)"
+    ]
+  }
+}
